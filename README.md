@@ -6,6 +6,7 @@ Use nginx + lua to restrict some of the CKB RPC methods from being requested.
 clear_banned_addresses
 set_ban
 set_network_active
+ping_peers
 add_node
 remove_node
 remove_transaction
